@@ -1,0 +1,80 @@
+img{
+    width: 300px;
+    height: 300px;
+    border-radius: 100%;
+    border: 3px solid darkviolet;
+}
+h2{
+    margin-top: 20px;
+    color: white;
+}
+.bio-page{
+    color: darkviolet;
+    margin-bottom: 40px;
+}
+.main-div{
+    padding: 30px;
+    
+}
+span{
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    margin-left: 100px;
+    margin-bottom: 20px;
+}
+p{
+    margin-left: 20px;
+}
+section{
+    margin-left: 200px;
+    width: 500px;
+    padding: 50px;
+    background-color:black;
+}
+.gen-btn{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    background-color: darkviolet;
+    padding: 50px;
+}
+.like-btn{ 
+    padding: 15px;
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    background-color: white;
+    color: blue;
+}
+.like-btn:hover{
+    background-color: blue;
+    color: white;
+}
+
+.follow-btn{
+     padding: 15px;
+     font-size: 15px;
+     font-weight: bold;
+     border: none;
+     border-radius: 20px;
+     background-color:gainsboro;
+     color:darkgreen;
+}
+.follow-btn:hover{
+    background-color: green;
+    color: white;
+}
+.show-btn{
+     padding: 15px;
+     font-size: 15px;
+     font-weight: bold;
+     border: none;
+     border-radius: 20px;
+     background-color:darkcyan;
+}
+.show-btn:hover{
+    background-color: lime;
+    color: orchid;
+}

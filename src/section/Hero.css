@@ -1,0 +1,389 @@
+
+/* MAIN CONTAINER */
+.main {
+  margin-left: 230px;
+  width: calc(100% - 230px);
+  min-height: 100vh;
+  background: #111c30;
+  overflow-x: hidden;
+}
+
+/* HERO SECTION */
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 35px;
+  background: #111c30;
+  box-sizing: border-box;
+}
+
+/* HERO CONTAINER */
+.hero-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 55px;
+}
+
+/* LEFT CONTENT */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+/* STATUS */
+.hero-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  background: rgba(37, 99, 235, 0.12);
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  border-radius: 30px;
+  color: #38bdf8;
+  font-size: 12px;
+  margin-bottom: 28px;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  background: #22c55e;
+  border-radius: 50%;
+}
+
+/* GREETING */
+.hero-greeting {
+  color: #38bdf8;
+  font-size: 19px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* NAME */
+.hero-content h1 {
+  font-size: clamp(38px, 5vw, 65px);
+  line-height: 1.15;
+  font-weight: 800;
+  letter-spacing: -2px;
+  margin: 0 0 20px;
+  color: #ffffff;
+}
+
+.hero-content h1 span {
+  color: #38bdf8;
+}
+
+/* PROFESSION */
+.hero-content h2 {
+  max-width: 650px;
+  font-size: 21px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  color: #cbd5e1;
+}
+
+.hero-content h2 span {
+  color: #38bdf8;
+}
+
+/* DESCRIPTION */
+.hero-description {
+  max-width: 600px;
+  color: #aebbd0;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 22px;
+}
+
+/* LOCATION */
+.hero-location {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #cbd5e1;
+  font-size: 13px;
+  margin-bottom: 28px;
+}
+
+.hero-location svg {
+  color: #38bdf8;
+}
+
+/* BUTTONS */
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 32px;
+}
+
+.hero-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 20px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.primary-btn {
+  background: #38bdf8;
+  color: #091d2e;
+}
+
+.primary-btn:hover {
+  background: #ffffff;
+  transform: translateY(-3px);
+}
+
+.secondary-btn {
+  border: 1px solid #475569;
+  color: #ffffff;
+  background: transparent;
+}
+
+.secondary-btn:hover {
+  border-color: #38bdf8;
+  color: #38bdf8;
+  transform: translateY(-3px);
+}
+
+/* SOCIAL LINKS */
+.hero-socials {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+.hero-socials span {
+  color: #aebbd0;
+  font-size: 13px;
+}
+
+.hero-socials a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #cbd5e1;
+  transition: 0.3s ease;
+}
+
+.hero-socials a:hover {
+  color: #38bdf8;
+  transform: translateY(-4px);
+}
+
+.hero-email {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 15px;
+  color: #94a3b8;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+/* PROFILE IMAGE */
+.hero-image-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 390px;
+  margin: auto;
+  padding: 15px;
+}
+
+/* IMAGE BACKGROUND */
+.hero-image-bg {
+  position: absolute;
+  inset: 15px;
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #38bdf8
+  );
+  border-radius: 45% 45% 20% 20%;
+  transform: rotate(-6deg);
+  opacity: 0.85;
+}
+
+/* IMAGE */
+.hero-image {
+  position: relative;
+  width: 100%;
+  height: 430px;
+  border: 5px solid #26364e;
+  border-radius: 48% 48% 25% 25%;
+  overflow: hidden;
+  background: #1e293b;
+  z-index: 1;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+/* FLOATING CARD */
+.floating-tech-card {
+  position: absolute;
+  bottom: 35px;
+  left: -35px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  background: #1e293b;
+  border: 1px solid #475569;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  z-index: 2;
+}
+
+.floating-tech-card svg {
+  color: #38bdf8;
+}
+
+.floating-tech-card strong {
+  display: block;
+  color: #ffffff;
+  font-size: 13px;
+}
+
+.floating-tech-card small {
+  display: block;
+  color: #aebbd0;
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+/* TABLET */
+@media (max-width: 1100px) {
+  .hero-container {
+    gap: 30px;
+    grid-template-columns: 1.1fr 0.9fr;
+  }
+
+  .hero-image {
+    height: 370px;
+  }
+
+  .hero-content h1 {
+    font-size: 45px;
+  }
+
+  .hero-content h2 {
+    font-size: 18px;
+  }
+
+  .floating-tech-card {
+    left: -15px;
+  }
+}
+
+/* SMALLER SCREENS */
+@media (max-width: 768px) {
+  .main {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .hero-section {
+    min-height: auto;
+    padding: 55px 20px;
+  }
+
+  .hero-container {
+    grid-template-columns: 1fr;
+    gap: 55px;
+    max-width: 600px;
+  }
+
+  .hero-content {
+    text-align: center;
+  }
+
+  .hero-status {
+    justify-content: center;
+  }
+
+  .hero-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-location,
+  .hero-buttons,
+  .hero-socials {
+    justify-content: center;
+  }
+
+  .hero-email {
+    justify-content: center;
+  }
+
+  .hero-image-wrapper {
+    max-width: 320px;
+  }
+
+  .hero-image {
+    height: 370px;
+  }
+
+  .floating-tech-card {
+    left: -5px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  .hero-content h1 {
+    font-size: 38px;
+    letter-spacing: -1px;
+  }
+
+  .hero-content h2 {
+    font-size: 17px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-btn {
+    width: 100%;
+    max-width: 260px;
+    box-sizing: border-box;
+  }
+
+  .hero-socials {
+    gap: 17px;
+    flex-wrap: wrap;
+  }
+
+  .hero-image {
+    height: 330px;
+  }
+
+  .floating-tech-card {
+    bottom: 15px;
+  }
+}
