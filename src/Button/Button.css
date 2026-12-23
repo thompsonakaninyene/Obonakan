@@ -1,34 +1,155 @@
 
+/* =====================================
+   BUTTON SECTION
+===================================== */
+
 .button-section {
   display: flex;
   flex-direction: column;
   align-items: stretch;
-  gap: 20px;
+  justify-content: center;
+
+  gap: 12px;
   width: 100%;
-  margin-bottom: 150px;
+  margin: 25px 0 100px;
+  padding: 0 12px;
+
+  box-sizing: border-box;
 }
+
+/* =====================================
+   BUTTON LINKS
+===================================== */
 
 .button-section a {
-  text-decoration: none;
+  display: block;
   width: 100%;
+  text-decoration: none;
+  outline: none;
 }
+
+/* =====================================
+   BUTTON DESIGN
+===================================== */
 
 .button-section button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+
   width: 100%;
-  padding: 13px;
-  margin-top: 20px;
-  border: none;
-  border-radius: 6px;
-  background-color: transparent;
-  color: white;
-  font-size: 16px;
-  text-align: center;
+  min-height: 48px;
+  padding: 13px 18px;
+  margin: 0;
+
+  border: 1px solid rgba(56, 189, 248, 0.15);
+  border-radius: 9px;
+
+  background: rgba(30, 41, 59, 0.65);
+  color: #cbd5e1;
+
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  text-align: left;
+
   cursor: pointer;
-  transition: 0.3s ease;
+  overflow: hidden;
+
+  transition: all 0.3s ease;
 }
 
+/* =====================================
+   HOVER EFFECT
+===================================== */
+
 .button-section button:hover {
-  background-color: #38bdf8;
-   
-  padding-left: 20px;
+  color: #ffffff;
+  background: linear-gradient(
+    100deg,
+    #0284c7,
+    #38bdf8
+  );
+
+  border-color: #38bdf8;
+
+  padding-left: 25px;
+
+  box-shadow: 0 6px 18px rgba(56, 189, 248, 0.2);
+
+  transform: translateX(4px);
+}
+
+/* =====================================
+   ACTIVE BUTTON
+===================================== */
+
+.button-section button:active {
+  transform: scale(0.98);
+}
+
+/* =====================================
+   KEYBOARD ACCESSIBILITY
+===================================== */
+
+.button-section a:focus-visible button,
+.button-section button:focus-visible {
+  outline: 2px solid #38bdf8;
+  outline-offset: 3px;
+}
+
+/* =====================================
+   TABLETS
+===================================== */
+
+@media (max-width: 768px) {
+  .button-section {
+    gap: 10px;
+    margin: 20px 0 60px;
+    padding: 0 8px;
+  }
+
+  .button-section button {
+    min-height: 45px;
+    padding: 12px 15px;
+    font-size: 13px;
+  }
+}
+
+/* =====================================
+   MOBILE PHONES
+===================================== */
+
+@media (max-width: 480px) {
+  .button-section {
+    gap: 9px;
+    margin-bottom: 40px;
+    padding: 0;
+  }
+
+  .button-section button {
+    min-height: 43px;
+    padding: 11px 14px;
+    font-size: 12px;
+    border-radius: 7px;
+  }
+
+  .button-section button:hover {
+    padding-left: 19px;
+  }
+}
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .button-section button {
+    transition: none;
+  }
+
+  .button-section button:hover {
+    transform: none;
+  }
 }
