@@ -115,7 +115,7 @@ export default function Hero() {
               <button
                 type="button"
                 onClick={() =>
-                  window.open("https://facebook.com/", "_blank")
+                  window.open("", "_blank")
                 }
                 aria-label="Facebook"
               >
